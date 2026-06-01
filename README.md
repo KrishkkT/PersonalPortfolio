@@ -84,10 +84,3 @@ Ensure you have [Node.js](https://nodejs.org/) (v18.x or later) installed.
 4. Open [http://localhost:3000](http://localhost:3000) in your browser to explore the portfolio!
 
 ---
-
-## 🔒 Security & Decoupling Details
-
-This version has been purposefully decoupled from the live backend services:
-- **Zero Configuration**: No `.env` or API credentials are required to build or run the site.
-- **Local Data Stores**: Database queries are cleanly routed to local JS/TS arrays inside the `lib/` directory, allowing developers to see the exact structure and schemas of the production system.
-- **Admin Isolation**: The secure administrative dashboard routes (`/kjt-golb`) and write APIs have been omitted for public safety and repository simplicity.
